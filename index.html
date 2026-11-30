@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronald Oystein Edwards Johnson | Software Engineer</title>
+<meta name="description" content="Full-stack software engineer in Costa Rica: Java, Python, Azure, AI/LLM integration and technical SEO.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fa;--panel:#e9eef5;--ink:#16202e;--mute:#54627a;--line:#c9d3e2;--acc:#0b6bcb;--accink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0e141d;--panel:#151e2b;--ink:#e6ecf5;--mute:#9aa9c0;--line:#27344a;--acc:#5aa9ff;--accink:#08111d}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:320px 1fr;min-height:100vh;max-width:1180px;margin:0 auto}
+aside{position:sticky;top:0;align-self:start;height:100vh;padding:48px 32px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:20px}
+h1{font:800 clamp(2rem,4vw,2.6rem)/1.05 "Bricolage Grotesque",sans-serif;margin:0;letter-spacing:-.02em}
+.role{color:var(--mute);margin:0;font-weight:500}
+.contact{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.95rem}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;width:max-content}
+.lang button{font:600 .9rem "IBM Plex Sans",sans-serif;padding:7px 16px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--acc);color:var(--accink)}
+nav{display:grid;gap:4px;margin-top:auto}
+nav a{color:var(--mute);text-decoration:none;padding:4px 0;font-weight:500}
+nav a:hover{color:var(--acc)}
+main{padding:56px 48px 80px;max-width:820px}
+section{margin-bottom:56px;scroll-margin-top:24px}
+h2{font:800 1.6rem/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 20px;letter-spacing:-.01em}
+.sum{font-size:1.15rem;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:4px 12px;font-size:.92rem;background:var(--panel)}
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 32px 28px}
+.job::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--acc);border:3px solid var(--bg)}
+.job h3{margin:0;font-size:1.1rem}
+.job .meta{margin:2px 0 8px;color:var(--mute);font-size:.93rem}
+.job ul{margin:0;padding-left:18px;max-width:68ch}
+.job li{margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.plain{margin:0;padding-left:18px}
+.plain li{margin-bottom:6px}
+footer{color:var(--mute);font-size:.85rem}
+@media (max-width:860px){
+.wrap{display:block}
+aside{position:static;height:auto;padding:32px 22px;border-right:0;border-bottom:1px solid var(--line)}
+nav{display:none}
+main{padding:36px 22px 64px}
+.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+ <div class="lang" role="group" aria-label="Language">
+  <button type="button" data-l="en" aria-pressed="true">EN</button>
+  <button type="button" data-l="es" aria-pressed="false">ES</button>
+ </div>
+ <div><h1>Ronald Oystein Edwards Johnson</h1><p class="role" id="role"></p></div>
+ <ul class="contact">
+  <li id="loc"></li>
+  <li><a href="mailto:oystein.30.12@gmail.com">oystein.30.12@gmail.com</a></li>
+  <li><a href="tel:+50687043265">+506 8704-3265</a></li>
+ </ul>
+ <nav id="nav" aria-label="Sections"></nav>
+</aside>
+<main id="main"></main>
+</div>
+<script>
+var D={
+en:{role:"Software Engineer · Full-Stack Developer",loc:"Curridabat, San José, Costa Rica",
+ s:[["about","About"],["skills","Expertise"],["exp","Experience"],["edu","Education & certifications"],["lang","Languages"]],
+ sum:"Full-stack software engineer with experience in web applications, cloud computing, AI and technical SEO. I build with JavaScript, Java, Python, SQL and Microsoft Azure, integrate RESTful APIs and set up CI/CD workflows. I have supported global brands including Nike and 3M. Certified Scrum Master with training in AI engineering, automation, Docker, MongoDB and cybersecurity.",
+ skills:["Full-stack development","Web applications","RESTful APIs","AI & LLMs","AI agents & automation","Microsoft Azure & AWS","DevOps, CI/CD & Docker","Python","Java","JavaScript","SQL Server & MongoDB","Technical SEO","Data analytics","Cloud security basics","Agile & Scrum","Troubleshooting"],
+ jobs:[
+ ["Software Engineer","Walker Labs","Aug 2025 – Oct 2026",["Built and maintained full-stack web applications with HTML, CSS, Java and SQL Server.","Designed, integrated and maintained RESTful APIs.","Integrated Large Language Models into application workflows for AI-powered automation.","Implemented CI/CD pipelines for development, testing and deployment, and supported Azure environments."]],
+ ["Senior SEO Specialist","Concentrix Catalyst (Nike Mexico)","Sep 2024 – Jul 2025",["Led organic search for Nike.com/mx, focused on visibility, site performance and revenue.","Ran technical SEO audits with Botify covering crawlability and indexing.","Turned traffic, CTR, conversion and competitor data into growth recommendations."]],
+ ["Senior SEO Specialist","Meta Digital","Oct 2022 – Nov 2023",["Developed and executed SEO strategies to improve organic visibility and conversions.","Worked with developers and content teams on on-page improvements and ROI reporting."]],
+ ["Technical SEO Specialist","3M Costa Rica","Mar 2022 – Oct 2022",["Managed technical SEO across 3M websites using Adobe Analytics, Botify, Screaming Frog, Search Console and Lighthouse.","Built Power BI and Tableau dashboards for global stakeholders."]],
+ ["SEO Specialist","Servicios Grupo Mundial S.A.","Jan 2021 – Mar 2022",["Executed technical audits, keyword research and backlink analysis with Ahrefs, Moz and Screaming Frog.","Coordinated SEO work with Agile and Scrum."]],
+ ["Azure Developer Support Engineer, Level 2","Tek Experts","Jan 2020 – Jan 2021",["Supported Azure services, deployments and Azure DevOps CI/CD pipelines, Repos and GitHub integrations.","Helped customers deploy with Docker, Windows Containers and Azure App Service."]],
+ ["SEO / Scrum Master","GBS Data Corporation","May 2018 – Jan 2020",["Facilitated sprint planning, stand-ups, retrospectives and backlog refinement.","Coached development teams on Agile practices and supported technical SEO."]],
+ ["Sales Transaction Acceleration Representative","Concentrix (Cisco)","Mar 2016 – Apr 2018",["Prepared sales quotations and identified opportunities for Cisco account managers."]]],
+ edu:["Systems Engineering, Universidad Hispanoamericana","Web Design & Development Technician, Instituto Bilingüe de Idiomas y Tecnología (2014)","Computer Networks Technician, Instituto Jiménez (2014)"],
+ cert:["Microsoft Azure AI Essentials Professional Certificate, Microsoft & LinkedIn Learning (2026)","Fundamentals of AI Engineering (2026)","AI Agents for Cybersecurity (2026)","Using Python for Automation (2026)","Learning Docker (2026)","MongoDB Essential Training (2026)","Microsoft Security Essentials (2026)","Microsoft Azure Essentials, Microsoft Press (2026)","Certified Scrum Master, Scrum Alliance (ID 000959105)","SEO, Universidad San Marcos (2021)","SEO: Link Building (2021)","Using AI as Your SEO Assistant (2024)"],
+ langs:["Spanish: native","English: C1 (advanced)"],eh:"Education",ch:"Certifications",foot:"Last updated November 2026"},
+es:{role:"Ingeniero de Software · Desarrollador Full-Stack",loc:"Curridabat, San José, Costa Rica",
+ s:[["about","Perfil"],["skills","Especialización"],["exp","Experiencia"],["edu","Formación y certificaciones"],["lang","Idiomas"]],
+ sum:"Ingeniero de software full-stack con experiencia en aplicaciones web, computación en la nube, inteligencia artificial y SEO técnico. Desarrollo con JavaScript, Java, Python, SQL y Microsoft Azure, integro APIs RESTful e implemento procesos CI/CD. He trabajado en proyectos para marcas internacionales como Nike y 3M. Scrum Master certificado, con formación en ingeniería de IA, automatización, Docker, MongoDB y ciberseguridad.",
+ skills:["Desarrollo full-stack","Aplicaciones web","APIs RESTful","IA y modelos de lenguaje (LLMs)","Agentes de IA y automatización","Microsoft Azure y AWS","DevOps, CI/CD y Docker","Python","Java","JavaScript","SQL Server y MongoDB","SEO técnico","Análisis de datos","Seguridad en la nube","Agile y Scrum","Resolución de problemas"],
+ jobs:[
+ ["Ingeniero de Software","Walker Labs","Ago 2025 – Oct 2026",["Desarrollé y mantuve aplicaciones web full-stack con HTML, CSS, Java y SQL Server.","Diseñé, integré y mantuve APIs RESTful.","Integré modelos de lenguaje (LLMs) en flujos de aplicaciones para automatización con IA.","Implementé pipelines CI/CD para desarrollo, pruebas y despliegue, y di soporte a entornos de Azure."]],
+ ["Especialista Senior en SEO","Concentrix Catalyst (Nike México)","Sep 2024 – Jul 2025",["Lideré el posicionamiento orgánico de Nike.com/mx: visibilidad, rendimiento del sitio e ingresos.","Realicé auditorías técnicas con Botify sobre rastreo e indexación.","Convertí datos de tráfico, CTR, conversiones y competencia en recomendaciones de crecimiento."]],
+ ["Especialista Senior en SEO","Meta Digital","Oct 2022 – Nov 2023",["Desarrollé y ejecuté estrategias SEO para mejorar la visibilidad orgánica y las conversiones.","Trabajé con desarrolladores y equipos de contenido en mejoras On-Page e informes de ROI."]],
+ ["Especialista en SEO Técnico","3M Costa Rica","Mar 2022 – Oct 2022",["Gestioné el SEO técnico de sitios de 3M con Adobe Analytics, Botify, Screaming Frog, Search Console y Lighthouse.","Creé paneles en Power BI y Tableau para equipos internacionales."]],
+ ["Especialista en SEO","Servicios Grupo Mundial S.A.","Ene 2021 – Mar 2022",["Ejecuté auditorías técnicas, investigación de palabras clave y análisis de backlinks con Ahrefs, Moz y Screaming Frog.","Coordiné iniciativas SEO con Agile y Scrum."]],
+ ["Ingeniero de Soporte de Desarrollo Azure, Nivel 2","Tek Experts","Ene 2020 – Ene 2021",["Brindé soporte en servicios de Azure, despliegues y pipelines CI/CD de Azure DevOps, Repos e integraciones con GitHub.","Asistí a clientes con despliegues en Docker, Windows Containers y Azure App Service."]],
+ ["Especialista SEO / Scrum Master","GBS Data Corporation","May 2018 – Ene 2020",["Facilité planificación de sprints, reuniones diarias, retrospectivas y refinamiento del backlog.","Orienté a equipos de desarrollo en prácticas ágiles y apoyé el SEO técnico."]],
+ ["Representante de Aceleración de Transacciones Comerciales","Concentrix (Cisco)","Mar 2016 – Abr 2018",["Preparé cotizaciones e identifiqué oportunidades de negocio para gerentes de cuentas de Cisco."]]],
+ edu:["Ingeniería de Sistemas, Universidad Hispanoamericana","Técnico en Diseño y Desarrollo Web, Instituto Bilingüe de Idiomas y Tecnología (2014)","Técnico en Redes de Computadoras, Instituto Jiménez (2014)"],
+ cert:["Certificado Profesional en Fundamentos de IA de Microsoft Azure, Microsoft y LinkedIn Learning (2026)","Fundamentos de Ingeniería de IA (2026)","Agentes de IA para Ciberseguridad (2026)","Automatización de Procesos con Python (2026)","Fundamentos de Docker (2026)","Formación Esencial en MongoDB (2026)","Fundamentos de Seguridad de Microsoft (2026)","Fundamentos de Microsoft Azure, Microsoft Press (2026)","Certified Scrum Master, Scrum Alliance (ID 000959105)","SEO, Universidad San Marcos (2021)","SEO: Construcción de Enlaces (2021)","IA como Asistente SEO (2024)"],
+ langs:["Español: nativo","Inglés: C1 (avanzado)"],eh:"Formación académica",ch:"Certificaciones",foot:"Última actualización: noviembre 2026"}};
+function li(a){return a.map(function(x){return"<li>"+x+"</li>"}).join("")}
+function render(l){
+ var d=D[l],s=d.s,h="";
+ document.documentElement.lang=l;
+ document.getElementById("role").textContent=d.role;
+ document.getElementById("loc").textContent=d.loc;
+ document.getElementById("nav").innerHTML=s.map(function(x){return'<a href="#'+x[0]+'">'+x[1]+"</a>"}).join("");
+ h+='<section id="about"><h2>'+s[0][1]+'</h2><p class="sum">'+d.sum+"</p></section>";
+ h+='<section id="skills"><h2>'+s[1][1]+'</h2><ul class="tags">'+li(d.skills)+"</ul></section>";
+ h+='<section id="exp"><h2>'+s[2][1]+'</h2><div class="tl">'+d.jobs.map(function(j){return'<div class="job"><h3>'+j[0]+'</h3><p class="meta">'+j[1]+" · "+j[2]+"</p><ul>"+li(j[3])+"</ul></div>"}).join("")+"</div></section>";
+ h+='<section id="edu"><h2>'+s[3][1]+'</h2><div class="two"><div><h3>'+d.eh+'</h3><ul class="plain">'+li(d.edu)+'</ul></div><div><h3>'+d.ch+'</h3><ul class="plain">'+li(d.cert)+"</ul></div></div></section>";
+ h+='<section id="lang"><h2>'+s[4][1]+'</h2><ul class="plain">'+li(d.langs)+'</ul></section><footer>'+d.foot+"</footer>";
+ document.getElementById("main").innerHTML=h;
+ document.title="Ronald Oystein Edwards Johnson | "+(l==="es"?"Ingeniero de Software":"Software Engineer");
+ document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
+}
+document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){render(b.dataset.l)})});
+render((navigator.language||"en").slice(0,2)==="es"?"es":"en");
+</script>
+</body>
+</html>
